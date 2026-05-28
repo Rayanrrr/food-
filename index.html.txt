@@ -1,0 +1,196 @@
+export default function ThemparaduwaWebsite() {
+  const menuItems = [
+    "කූනිස්සෝ චිලි පෙස්ටි",
+    "කෙසෙල් මුව චිලි පෙස්ටි",
+    "උම්බලකඩ චිලි පෙස්ටි",
+    "ලුනු දෙහි",
+    "මාළු කට්ලට්",
+    "එළවළු කට්ලට්",
+    "චීස් කට්ලට්",
+    "මාළු රෝල්ස්",
+    "චිකන් රෝල්ස්",
+    "එළවළු රෝල්ස්",
+    "චීස් චිකන් රෝල්ස්",
+    "ටූනා සැන්විච්",
+    "චිකන් සැන්විච්",
+    "චිකන් චීස් සැන්විච්",
+  ];
+
+  return (
+    <div className="min-h-screen bg-black text-white font-sans">
+      {/* Hero Section */}
+      <section className="relative overflow-hidden bg-gradient-to-r from-black via-red-950 to-black py-20 px-6 text-center border-b border-yellow-500">
+        <div className="max-w-6xl mx-auto">
+          <h1 className="text-6xl md:text-7xl font-extrabold text-yellow-400 drop-shadow-lg">
+            තෙම්පරාදුව
+          </h1>
+
+          <p className="mt-6 text-2xl text-gray-200 leading-relaxed">
+            රසට කන්න ආස ඔබ වෙනුවෙන්ම... 🌶️
+          </p>
+
+          <p className="mt-4 text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-8">
+            ගෙදරම හදන පිරිසිදු හා රසවත් කෑම දැන් ඔබේ නිවසටම!
+            විවිධ චිලි පෙස්ටි, කට්ලට්, රෝල්ස් සහ සැන්විච් වර්ග
+            ආදරයෙන් සහ පිරිසිදු ලෙස සකස් කර ඔබ වෙත ගෙන එයි.
+          </p>
+
+          <div className="mt-10 flex flex-col md:flex-row gap-4 justify-center">
+            <a
+              href="https://wa.me/94725018517"
+              target="_blank"
+              className="bg-yellow-400 text-black px-8 py-4 rounded-2xl text-lg font-bold shadow-lg hover:scale-105 transition"
+            >
+              WhatsApp Order
+            </a>
+
+            <a
+              href="tel:0725018517"
+              className="border border-yellow-400 text-yellow-400 px-8 py-4 rounded-2xl text-lg font-bold hover:bg-yellow-400 hover:text-black transition"
+            >
+              Call Now
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="py-16 px-6 bg-[#111111]">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-4xl font-bold text-yellow-400 mb-6">
+            About Us
+          </h2>
+
+          <p className="text-lg leading-9 text-gray-300">
+            <span className="text-yellow-400 font-bold">තෙම්පරාදුව</span>{" "}
+            යනු රසවත් ශ්‍රී ලාංකීය කෑම රසයන් ඔබ වෙත ගෙන එන
+            online food business එකකි. සියළුම උත්සව අවස්ථාවන්
+            සඳහා කෑම ඔඩර් බාර ගනු ලැබේ.
+          </p>
+        </div>
+      </section>
+
+      {/* Menu */}
+      <section className="py-20 px-6 bg-gradient-to-b from-red-950 to-black">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-5xl font-bold text-center text-yellow-400 mb-14">
+            Our Menu
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {menuItems.map((item, index) => (
+              <div
+                key={index}
+                className="bg-black border border-yellow-500 rounded-3xl p-6 shadow-xl hover:scale-105 transition duration-300"
+              >
+                <div className="flex items-center justify-between gap-4">
+                  <h3 className="text-2xl font-semibold text-white leading-8">
+                    {item}
+                  </h3>
+
+                  <span className="text-yellow-400 text-3xl">🍴</span>
+                </div>
+
+                <div className="mt-6 border border-dashed border-gray-500 rounded-xl py-3 text-center text-gray-400">
+                  Price
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Catering */}
+      <section className="py-20 px-6 bg-[#111111] text-center">
+        <div className="max-w-4xl mx-auto bg-gradient-to-r from-red-950 to-black border border-yellow-500 rounded-[30px] p-10 shadow-2xl">
+          <h2 className="text-4xl font-bold text-yellow-400 mb-6">
+            Catering & Events
+          </h2>
+
+          <p className="text-xl text-gray-300 leading-9">
+            🎉 සියළුම උත්සව අවස්ථාවන් සඳහා කෑම ඔඩර් බාර ගනු ලැබේ.
+            Birthday Parties, Family Events, Office Events සහ වෙනත්
+            අවස්ථාවන් සඳහා අදම අප අමතන්න.
+          </p>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="py-20 px-6 bg-black border-t border-yellow-500">
+        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-10">
+          <div>
+            <h2 className="text-4xl font-bold text-yellow-400 mb-8">
+              Contact Us
+            </h2>
+
+            <div className="space-y-6 text-lg text-gray-300">
+              <p>
+                📞 Phone: <span className="text-yellow-400">0725018517</span>
+              </p>
+
+              <p>
+                💬 WhatsApp: <span className="text-yellow-400">0725018517</span>
+              </p>
+
+              <p>
+                📍 Location: <span className="text-yellow-400">Online Service</span>
+              </p>
+
+              <p>
+                🌐 Facebook: 
+                <a
+                  href="https://www.facebook.com/profile.php?id=61590598074743"
+                  target="_blank"
+                  className="text-yellow-400 underline ml-2"
+                >
+                  Visit Page
+                </a>
+              </p>
+            </div>
+          </div>
+
+          {/* Order Form */}
+          <div className="bg-[#111111] border border-yellow-500 rounded-3xl p-8 shadow-xl">
+            <h3 className="text-3xl font-bold text-yellow-400 mb-6">
+              Online Order Form
+            </h3>
+
+            <form className="space-y-5">
+              <input
+                type="text"
+                placeholder="Your Name"
+                className="w-full bg-black border border-gray-700 rounded-xl p-4 text-white outline-none focus:border-yellow-400"
+              />
+
+              <input
+                type="tel"
+                placeholder="Phone Number"
+                className="w-full bg-black border border-gray-700 rounded-xl p-4 text-white outline-none focus:border-yellow-400"
+              />
+
+              <textarea
+                placeholder="Your Order"
+                rows="5"
+                className="w-full bg-black border border-gray-700 rounded-xl p-4 text-white outline-none focus:border-yellow-400"
+              ></textarea>
+
+              <button
+                type="submit"
+                className="w-full bg-yellow-400 text-black py-4 rounded-2xl font-bold text-lg hover:scale-105 transition"
+              >
+                Submit Order
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-red-950 py-8 text-center text-gray-300 border-t border-yellow-500">
+        <p className="text-lg">
+          © 2026 තෙම්පරාදුව | All Rights Reserved
+        </p>
+      </footer>
+    </div>
+  );
+}
